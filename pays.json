@@ -1,0 +1,14 @@
+[
+    {
+        "nom": "Japan",
+        "capitale": "Tokyo",
+        "region": "Asia",
+        "population": 125836021
+    },
+    {
+        "nom": "France",
+        "capitale": "Paris",
+        "region": "Europe",
+        "population": 67391582
+    }
+]
